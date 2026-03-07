@@ -18,6 +18,8 @@
             /* Lighter grey for contrast */
             --hero-text: #000000;
             /* Black text specifically for over the video */
+            --hero-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 0 0 30px rgba(255, 255, 255, 0.4);
+            /* White glow to ensure readability against any video background */
             --font-display: 'Cormorant Garamond', serif;
             --font-ui: 'DM Mono', monospace;
         }
@@ -68,6 +70,8 @@
             pointer-events: auto;
             color: var(--hero-text);
             /* Black text over video */
+            text-shadow: var(--hero-shadow);
+            font-weight: 600;
             text-decoration: none;
         }
 
@@ -79,10 +83,11 @@
 
         .nav-link {
             font-family: var(--font-ui);
-            font-weight: 300;
+            font-weight: 600;
             font-size: 11px;
             color: var(--hero-text);
             /* Black text over video */
+            text-shadow: var(--hero-shadow);
             text-decoration: none;
             position: relative;
             padding-bottom: 4px;
@@ -155,8 +160,10 @@
             font-family: var(--font-display);
             font-size: 24px;
             font-style: italic;
+            font-weight: 600;
             color: var(--hero-text);
-            opacity: 0.8;
+            text-shadow: var(--hero-shadow);
+            opacity: 1;
             letter-spacing: 0.1em;
             pointer-events: none;
         }
@@ -165,10 +172,13 @@
             position: absolute;
             bottom: 25%;
             font-family: var(--font-display);
-            font-size: 13px;
+            font-size: 15px;
+            /* Slightly larger for readability */
+            font-weight: 600;
             letter-spacing: 0.3em;
-            color: rgba(0, 0, 0, 0.7);
-            /* Slightly muted black */
+            color: var(--hero-text);
+            /* Pure black */
+            text-shadow: var(--hero-shadow);
             text-align: center;
         }
 
@@ -188,6 +198,11 @@
             border: 1px solid var(--hero-text);
             background: transparent;
             color: var(--hero-text);
+            font-weight: 600;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+            /* Button glow */
+            background: rgba(255, 255, 255, 0.3);
+            /* Slight white tint behind text */
             font-family: var(--font-ui);
             font-size: 10px;
             letter-spacing: 0.1em;
@@ -207,11 +222,14 @@
             position: absolute;
             bottom: 40px;
             font-family: var(--font-ui);
-            font-size: 11px;
+            font-size: 13px;
+            /* Slightly larger for readability */
+            font-weight: 600;
             letter-spacing: 0.2em;
             color: var(--hero-text);
+            text-shadow: var(--hero-shadow);
             animation: bounce 2s infinite cubic-bezier(0.2, 1, 0.3, 1);
-            opacity: 0.5;
+            opacity: 1;
         }
 
         @keyframes bounce {
@@ -275,8 +293,11 @@
             opacity: 0;
             padding: 0 10%;
             font-family: var(--font-display);
-            font-size: 3rem;
+            font-size: 3.5rem;
+            /* Slightly larger for readability */
+            font-weight: 600;
             color: var(--hero-text);
+            text-shadow: var(--hero-shadow);
             /* Black text over video */
             text-align: center;
             width: 100%;
@@ -301,12 +322,15 @@
         .text-block span {
             display: block;
             font-family: var(--font-ui);
-            font-size: 12px;
+            font-size: 13px;
+            /* Slightly larger for readability */
+            font-weight: 600;
             letter-spacing: 0.2em;
             text-transform: uppercase;
             margin-top: 1rem;
-            color: rgba(0, 0, 0, 0.6);
-            /* Muted black */
+            color: var(--hero-text);
+            /* Pure black */
+            text-shadow: var(--hero-shadow);
         }
 
         /* NEW SECTIONS (Standard Scroll Below Hero) */
